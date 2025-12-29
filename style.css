@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a2a6c, #000);
+  color: white;
+}
+
+/* PASSWORD */
+.password-screen {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle, #000, #1a2a6c);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.hidden { display: none; }
+
+.error { color: #ff9a9e; }
+
+/* CANVAS */
+canvas {
+  position: fixed;
+  inset: 0;
+}
+
+/* MAIN */
+.container {
+  position: relative;
+  z-index: 10;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.photo {
+  width: 180px;
+  height: 180px;
+  margin: 20px auto;
+  border-radius: 50%;
+  border: 4px solid #ff9a9e;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+/* BOOK */
+.book {
+  width: 90%;
+  max-width: 500px;
+  height: 350px;
+  margin: 20px auto;
+  perspective: 1000px;
+}
+
+.page {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.18);
+  border-radius: 12px;
+  padding: 20px;
+  overflow-y: auto;
+  backface-visibility: hidden;
+  transition: transform 1s;
+}
+
+#page1 { transform-origin: left; }
+#page2 { transform: rotateY(180deg); }
+
+.book.open #page1 { transform: rotateY(-180deg); }
+.book.open #page2 { transform: rotateY(0deg); }
+
+/* ALBUM */
+.album {
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px,1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 3px solid #ff9a9e;
+}
+/* FULL IMAGE VIEW */
+.image-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.image-overlay img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 15px;
+  border: 4px solid #ff9a9e;
+}
+

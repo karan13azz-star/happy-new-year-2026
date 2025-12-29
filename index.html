@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2026 ❤️ Sonali</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <div class="password-screen" id="passwordScreen">
+    <h2>🔒 Private Page</h2>
+    <p>Enter the password to continue</p>
+    <input type="password" id="passwordInput" placeholder="Enter password" />
+    <button onclick="checkPassword()">Unlock</button>
+    <p id="error" class="error"></p>
+  </div>
+
+  <!-- FIREWORKS -->
+  <canvas id="fireworks"></canvas>
+
+  <!-- MAIN CONTENT -->
+  <div class="container hidden" id="mainContent">
+    <h1>Happy New Year <span>2026</span></h1>
+    <h2>Sonali ❤️</h2>
+
+    <div id="countdown" class="time"></div>
+
+    <div class="lock" id="lock">
+      💝 Your New Year Message Will Unlock at<br>
+      <strong>12:00 AM · 1 Jan 2026</strong>
+    </div>
+
+    <div class="photo">
+      <img src="sonali.jpg" alt="Sonali">
+    </div>
+
+    <!-- BUTTONS (LOCKED) -->
+    <div class="buttons hidden" id="buttons">
+      <button onclick="playFirework()">🎆 Sound</button>
+      <button onclick="flipPage()">📖 Open Book</button>
+      <button onclick="openAlbum()">📸 Memories</button>
+    </div>
+
+    <!-- BOOK -->
+    <div class="book hidden" id="book">
+      <div class="page" id="page1">
+        <h3>Dear Sonali 💖</h3>
+        <p>
+          The wait is finally over.<br><br>
+          2 years is completed, I want you to know
+          you are my most beautiful blessing.
+        </p>
+      </div>
+      <div class="page" id="page2">
+        <h3>My Heart ❤️</h3>
+        <p>
+          Thank you for being my love, my strength, my happiness.<br><br>
+            I promise to stay with you and support in 2026 forever.<br><br>
+               THANK YOU mujhe happy karne ke liye 🥺  
+                  AHH KYA likhu samjh nhi aa
+                    raha kher insta pe toh
+           likhunga hi(cry emoji)uff meri pasandida aurat hai
+            toh achi ❤️ kabhi ghamand nahi kiya par iska hahah
+             (cry emoji) baas khush raho aur kya chayie mujhe
+                 byeeeeee ❤️
+        </p>
+      </div>
+    </div>
+
+    <footer>Made with ❤️ just for you</footer>
+  </div>
+
+  <!-- ALBUM -->
+  <section id="album" class="album hidden">
+    <h2>💖 Memories of You 💖</h2>
+
+    <div class="gallery">
+      <img src="sonali1.jpg">
+      <img src="sonali2.jpg">
+      <img src="sonali3.jpg">
+      <img src="sonali4.jpg">
+      <img src="sonali5.jpg">
+      <img src="sonali6.jpg">
+    </div>
+
+    <button onclick="goBack()">⬅ Back</button>
+  </section>
+
+  <!-- AUDIO -->
+  <audio id="fireAudio" src="fireworks.mp3"></audio>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
